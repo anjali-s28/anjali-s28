@@ -1,83 +1,79 @@
-<!-- HEADER BANNER -->
+<!-- ANIMATED HEADER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Anjali%20Kumari&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cloud%20%26%20DevOps%20Engineer%20(Fresher)&descAlignY=58&descSize=20" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,50:7B2FF7,100:00F5D4&height=230&section=header&text=Anjali%20Kumari&fontSize=55&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=☁️%20Cloud%20%26%20DevOps%20Engineer%20|%20DevSecOps%20Enthusiast&descAlignY=62&descSize=18" width="100%"/>
 </p>
 
-<!-- TYPING ANIMATION -->
+<!-- TYPING ANIMATION (dark bar) -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=☁️+AWS+%7C+Azure+%7C+GCP;🔐+Building+DevSecOps+Pipelines;🐳+Containers+%26+Kubernetes;⚙️+Automating+Everything+with+IaC" alt="Typing animation" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=900&color=00F5D4&background=0D1117&center=true&vCenter=true&width=650&height=60&lines=☁️+AWS+%7C+Azure+%7C+GCP;🔐+Building+DevSecOps+Pipelines;🐳+Docker+%26+Kubernetes+Lover;⚙️+Automating+Everything+with+Terraform;🚀+Open+to+Work+-+Let's+Build+Together" alt="Typing animation" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Work-brightgreen?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/B.Tech-CSE%20Graduate-blueviolet?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Focus-Cloud%20%26%20DevOps-00B4D8?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/🟢_Open_to_Work-00C853?style=for-the-badge&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/🎓_B.Tech_CSE-7B2FF7?style=for-the-badge&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/☁️_Cloud_&_DevOps-00B4D8?style=for-the-badge&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/🔐_DevSecOps-FF006E?style=for-the-badge&labelColor=0D1117" />
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7B2FF7,50:00F5D4,100:FF006E&height=4" width="100%"/>
 
 ## 👩‍💻 About Me
 
-- 🎓 B.Tech CSE graduate
-- ☁️ Cloud & DevOps engineer (fresher), strong in **AWS** with working knowledge of **Azure** and **GCP**
-- 📜 Completed **DevOps with Multicloud** training at Maresh IT *(certificate expected December 2026)*
-- 🔐 Currently building **DevSecOps** and **CI/CD** projects on Kubernetes
-- 💼 **Open to full-time roles** (internships also welcome)
-- ⚡ I love automating infrastructure and building scalable, secure cloud systems
+<img align="right" width="320" src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=14&color=FF006E&background=0D1117&width=320&height=130&lines=$+terraform+apply;$+kubectl+get+pods;$+docker+build+-t+app+.;$+git+push+origin+main;$+echo+'Hire+me!+😄'" />
 
----
+- 🎓 B.Tech CSE graduate
+- ☁️ Cloud & DevOps engineer (fresher), strong in **AWS**, working knowledge of **Azure** and **GCP**
+- 📜 Completed **DevOps with Multicloud** at Maresh IT *(certificate expected December 2026)*
+- 🔐 Building **DevSecOps** and **CI/CD** projects on Kubernetes
+- 💼 **Open to full-time roles** (internships welcome too)
+- ⚡ I love automating infrastructure and building secure, scalable systems
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF006E,50:7B2FF7,100:00F5D4&height=4" width="100%"/>
 
 ## 🛠️ Tech Stack
 
-**☁️ Cloud**
-
+**☁️ Cloud**<br>
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 
-**🐧 OS & Scripting**
-
+**🐧 OS & Scripting**<br>
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-**📦 Containers & Orchestration**
-
+**📦 Containers**<br>
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
 
-**🏗️ Infrastructure as Code**
-
+**🏗️ Infrastructure as Code**<br>
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
 
-**🔄 CI/CD & Security**
-
+**🔄 CI/CD & Security**<br>
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Argo CD](https://img.shields.io/badge/Argo%20CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
 ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
 ![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=aquasecurity&logoColor=white)
 
-**📊 Monitoring**
-
+**📊 Monitoring**<br>
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 ![CloudWatch](https://img.shields.io/badge/CloudWatch-FF4F8B?style=for-the-badge&logo=amazoncloudwatch&logoColor=white)
 
-**🔧 Version Control**
-
+**🔧 Version Control**<br>
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F5D4,50:7B2FF7,100:FF006E&height=4" width="100%"/>
 
 ## 🚀 Featured Project
 
 <p align="center">
   <a href="https://github.com/anjali-s28/devsecops-jenkins-argocd-eks">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=anjali-s28&repo=devsecops-jenkins-argocd-eks&theme=tokyonight&hide_border=true" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=anjali-s28&repo=devsecops-jenkins-argocd-eks&theme=radical&hide_border=true" />
   </a>
 </p>
 
@@ -90,16 +86,20 @@ Automated pipeline that provisions infrastructure, scans code and container imag
 
 > 🔨 More projects coming soon. I'm actively building!
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7B2FF7,50:FF006E,100:00F5D4&height=4" width="100%"/>
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=anjali-s28&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anjali-s28&layout=compact&theme=tokyonight&hide_border=true" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api?username=anjali-s28&show_icons=true&theme=radical&hide_border=true" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anjali-s28&layout=compact&theme=radical&hide_border=true" height="170" />
 </p>
 
----
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=anjali-s28&theme=radical&hide_border=true" />
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF006E,50:00F5D4,100:7B2FF7&height=4" width="100%"/>
 
 ## 📫 Let's Connect
 
@@ -114,7 +114,7 @@ Automated pipeline that provisions infrastructure, scans code and container imag
 
 <p align="center"><i>☁️ "Automate everything, deploy with confidence." 🚀</i></p>
 
-<!-- FOOTER BANNER -->
+<!-- ANIMATED FOOTER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:00F5D4,50:7B2FF7,100:0D1117&height=140&section=footer&animation=twinkling" width="100%"/>
 </p>
