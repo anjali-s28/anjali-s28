@@ -23,7 +23,7 @@
 
 - 🎓 B.Tech CSE graduate
 - ☁️ Cloud & DevOps engineer (fresher), strong in **AWS**, working knowledge of **Azure** and **GCP**
-- 📜 Completed **DevOps with Multicloud** at Maresh IT *(certificate expected December 2026)*
+- 📜 Completed **DevOps with Multicloud** at Naresh IT 
 - 🔐 Building **DevSecOps** and **CI/CD** projects on Kubernetes
 - 💼 **Open to full-time roles** (internships welcome too)
 - ⚡ I love automating infrastructure and building secure, scalable systems
