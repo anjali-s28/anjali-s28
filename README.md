@@ -11,7 +11,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/🟢_Open_to_Work-00C853?style=for-the-badge&labelColor=0D1117" />
   <img src="https://img.shields.io/badge/🎓_B.Tech_CSE-7B2FF7?style=for-the-badge&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/☁️_Cloud_&_DevOps-00B4D8?style=for-the-badge&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/☁️_DevOps_&_Cloud-00B4D8?style=for-the-badge&labelColor=0D1117" />
   <img src="https://img.shields.io/badge/🔐_DevSecOps-FF006E?style=for-the-badge&labelColor=0D1117" />
 </p>
 
