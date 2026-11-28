@@ -1,6 +1,6 @@
 <!-- ANIMATED HEADER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:0D1117,50:7B2FF7,100:00F5D4&height=220&section=header&text=Anjali%20Kumari&fontSize=55&fontColor=ffffff&desc=Cloud%20and%20DevOps%20Engineer&descAlignY=70&descSize=20" width="100%"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=38&pause=1500&color=00F5D4&background=0D1117&center=true&vCenter=true&width=800&height=140&lines=Hi,+I'm+Anjali+Kumari;Cloud+and+DevOps+Engineer;DevSecOps+Enthusiast" alt="Header" />
 </p>
 
 <!-- TYPING ANIMATION (dark bar) -->
