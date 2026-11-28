@@ -1,6 +1,6 @@
 <!-- ANIMATED HEADER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,50:7B2FF7,100:00F5D4&height=230&section=header&text=Anjali%20Kumari&fontSize=55&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=☁️%20Cloud%20%26%20DevOps%20Engineer%20|%20DevSecOps%20Enthusiast&descAlignY=62&descSize=18" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:7B2FF7,100:00F5D4&height=230&section=header&text=Anjali%20Kumari&fontSize=55&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=Cloud%20and%20DevOps%20Engineer&descAlignY=62&descSize=20" width="100%"/>
 </p>
 
 <!-- TYPING ANIMATION (dark bar) -->
