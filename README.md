@@ -1,11 +1,11 @@
 <!-- ANIMATED HEADER -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=38&pause=1500&color=00F5D4&background=0D1117&center=true&vCenter=true&width=800&height=140&lines=Hi,+I'm+Anjali+Kumari;Cloud+and+DevOps+Engineer;DevSecOps+Enthusiast" alt="Header" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=38&pause=1500&color=00F5D4&background=0D1117&center=true&vCenter=true&width=800&height=140&lines=Hi,+I'm+Anjali+Kumari;Cloud+and+DevOps+Engineer;DevSecOps+%26+AIOps+Enthusiast" alt="Header" />
 </p>
 
 <!-- TYPING ANIMATION (dark bar) -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=900&color=00F5D4&background=0D1117&center=true&vCenter=true&width=650&height=60&lines=☁️+AWS+%7C+Azure+%7C+GCP;🔐+Building+DevSecOps+Pipelines;🐳+Docker+%26+Kubernetes+Lover;⚙️+Automating+Everything+with+Terraform;🚀+Open+to+Work+-+Let's+Build+Together" alt="Typing animation" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=900&color=00F5D4&background=0D1117&center=true&vCenter=true&width=700&height=60&lines=☁️+AWS+%7C+Azure+%7C+GCP;🔐+Building+DevSecOps+Pipelines;🤖+Adding+AI+Reviews+to+Terraform+Pipelines;🐳+Docker+%26+Kubernetes+Lover;⚙️+Automating+Everything+with+Terraform;🚀+Open+to+Work+-+Let's+Build+Together" alt="Typing animation" />
 </p>
 
 <p align="center">
@@ -13,18 +13,20 @@
   <img src="https://img.shields.io/badge/🎓_B.Tech_CSE-7B2FF7?style=for-the-badge&labelColor=0D1117" />
   <img src="https://img.shields.io/badge/☁️_DevOps_&_Cloud-00B4D8?style=for-the-badge&labelColor=0D1117" />
   <img src="https://img.shields.io/badge/🔐_DevSecOps-FF006E?style=for-the-badge&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/🤖_AIOps-FF7B00?style=for-the-badge&labelColor=0D1117" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7B2FF7,50:00F5D4,100:FF006E&height=4" width="100%"/>
 
 ## 👩‍💻 About Me
 
-<img align="right" width="320" src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=14&color=FF006E&background=0D1117&width=320&height=130&lines=$+terraform+apply;$+kubectl+get+pods;$+docker+build+-t+app+.;$+git+push+origin+main;$+echo+'Hire+me!+😄'" />
+<img align="right" width="320" src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=14&color=FF006E&background=0D1117&width=320&height=150&lines=$+terraform+apply;$+ollama+run+llama3.2:3b;$+kubectl+get+pods;$+docker+build+-t+app+.;$+git+push+origin+main;$+echo+'Hire+me!+😄'" />
 
 - 🎓 B.Tech CSE graduate
 - ☁️ DevOps & Cloud engineer (fresher), strong in **AWS**, working knowledge of **Azure** and **GCP**
 - 📜 Completed **DevOps with Multicloud** at Naresh IT 
-- 🔐 Building **DevSecOps** and **CI/CD** projects on Kubernetes
+- 🔐 Building **DevSecOps**, **CI/CD** and **AIOps** projects with Kubernetes, Terraform and GitHub Actions
+- 🤖 Built a Terraform pipeline where a local AI model (**Ollama**) reviews every infrastructure change before it reaches AWS
 - 💼 **Open to full-time roles** (internships welcome too)
 - ⚡ I love automating infrastructure and building secure, scalable systems
 
@@ -58,6 +60,13 @@
 ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
 ![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=aquasecurity&logoColor=white)
 
+**🤖 AIOps & IaC Quality**<br>
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Checkov](https://img.shields.io/badge/Checkov-5C4EE5?style=for-the-badge)
+![TFLint](https://img.shields.io/badge/TFLint-7B42BC?style=for-the-badge)
+![Infracost](https://img.shields.io/badge/Infracost-0AA8A7?style=for-the-badge)
+![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)
+
 **📊 Monitoring**<br>
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
@@ -88,7 +97,7 @@ Automated pipeline that provisions infrastructure, scans code and container imag
 
 <p align="center">
   <a href="https://github.com/anjali-s28/terraform-aiops-pipeline">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=anjali-s28&repo=terraform-aiops-pipeline&theme=radical&hide_border=true" />
+    <img src="https://opengraph.githubassets.com/1/anjali-s28/terraform-aiops-pipeline" width="450" alt="terraform-aiops-pipeline" />
   </a>
 </p>
 
