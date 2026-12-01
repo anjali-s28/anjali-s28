@@ -69,7 +69,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F5D4,50:7B2FF7,100:FF006E&height=4" width="100%"/>
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
 <p align="center">
   <a href="https://github.com/anjali-s28/devsecops-jenkins-argocd-eks">
@@ -83,6 +83,21 @@ Automated pipeline that provisions infrastructure, scans code and container imag
 **Tools:** Jenkins • Terraform • SonarQube • Trivy • Argo CD • AWS EKS
 
 👉 [View the project](https://github.com/anjali-s28/devsecops-jenkins-argocd-eks)
+
+---
+
+<p align="center">
+  <a href="https://github.com/anjali-s28/terraform-aiops-pipeline">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=anjali-s28&repo=terraform-aiops-pipeline&theme=radical&hide_border=true" />
+  </a>
+</p>
+
+### 🤖 Terraform AIOps Pipeline with Local AI Review
+Reviews every Terraform change before it reaches AWS. Runs lint, security and cost checks, then a local AI model writes a plain-language risk report that goes to the pull request and Slack. Production deploys need manual approval, and a daily drift check catches manual changes.
+
+**Tools:** Terraform • GitHub Actions • Ollama • TFLint • Checkov • Infracost • Slack • AWS S3 + EC2
+
+👉 [View the project](https://github.com/anjali-s28/terraform-aiops-pipeline)
 
 > 🔨 More projects coming soon. I'm actively building!
 
